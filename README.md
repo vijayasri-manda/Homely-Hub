@@ -1,22 +1,3 @@
-<div align="center">
-
-### 🏠 HomelyHub - Your Gateway to Perfect Stays
-
-**Built with ❤ by [Manda Vijaya Sri](https://github.com/vijayasri-manda)**
-
-WSA Project 2025
-
----
-
-"Making every journey feel like home"
-
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vijayasri-manda)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijaya-sri-manda-399a56343/)
-
-</div>
-
----
-
 # 🏨 WSA HomelyHub Application
 
 **HomelyHub** is a full-stack **hotel booking web application** inspired by Airbnb, built using the **MERN stack** (MongoDB, Express.js, React.js, Node.js) with payment integration via **Razorpay** and cloud image storage via **ImageKit**.  
@@ -179,18 +160,21 @@ npm run dev
 
 <div align="center">
 
-## 💫 Contributing
+<div align="center">
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+### 🏠 HomelyHub - Your Gateway to Perfect Stays
 
-## 📝 License
+**Built with ❤ by [Manda Vijaya Sri](https://github.com/vijayasri-manda)**
 
-This project is licensed under the MIT License.
+WSA Project 2025
 
 ---
 
-**🌟 If you found this project helpful, please give it a star!**
+"Making every journey feel like home"
 
-© 2025 WSA - Built with ❤️ by [Manda Vijaya Sri](https://github.com/vijayasri-manda)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vijayasri-manda)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijaya-sri-manda-399a56343/)
 
 </div>
+
+---
